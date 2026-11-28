@@ -1,11 +1,8 @@
-AllTools 1.0.0: the first release.
+AllTools 1.0.1 ties the app into TorusApps.com.
 
-- 88 tools in 12 groups: measure, site, navigate, sound, light, camera, sensors, time, convert and calculate, health, device and network, everyday
-- Spirit level, ruler, inclinometer, sound meter and noise dosimeter, laser level, camera tape, compass with OS grid references, offline maps, code and text scanners
-- Translator for 24 languages, translated on the phone once you download a language pack
-- Every online feature is off until you switch it on, and every connection is listed in Settings, Network log
-- History with stamped photos and CSV or PDF reports, widgets, Quick Settings tiles and dark, light and black themes
+- New Update check switch in Settings > Online features (off until you switch it on, logged like every other connection). When on, AllTools reads the signed app list on torusapps.com and shows "Update available", which opens torusapps.com/alltools/. Nothing downloads in the app.
+- Settings > About: Website and Check for updates (torusapps.com/alltools/), More apps (torusapps.com), Privacy policy (torusapps.com/privacy/), Email (hello@torusapps.com) and "Developed by Jonathan Jackson".
+- Android 12+ start-up screen now uses AllTools' dark background, flowing straight into its own opening screen.
+- Sample links shown in the QR and NFC demos now point at torusapps.com.
 
-Needs Android 11 or later.
-
-Full notes: https://customgpter.github.io/alltools/releases.html
+Installs over the earlier version and keeps everything.
